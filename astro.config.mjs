@@ -1,15 +1,11 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://mymuttlife.co.uk',
+  site: process.env.PUBLIC_SITE_URL || 'https://mymuttlife.pages.dev',
   vite: {
     plugins: [tailwindcss()],
-    server: {
-      allowedHosts: ['mymuttlife.wemakeanyapp.co.uk']
-    }
   },
-  integrations: [sitemap()],
+  integrations: [],
 });
