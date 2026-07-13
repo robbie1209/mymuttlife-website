@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
-const siteUrl = 'https://mymuttlife.co.uk';
+const siteUrl = import.meta.env.PUBLIC_SITE_URL || 'https://mymuttlife.pages.dev';
 const canonicalUrl = `${siteUrl}/tools/dog-bed-calculator/`;
 
 const faqSchema = {

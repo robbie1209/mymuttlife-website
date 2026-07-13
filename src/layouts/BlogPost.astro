@@ -30,7 +30,7 @@ const {
   relatedSlugs = []
 } = Astro.props;
 
-const siteUrl = 'https://mymuttlife.co.uk';
+const siteUrl = import.meta.env.PUBLIC_SITE_URL || 'https://mymuttlife.pages.dev';
 const canonicalUrl = `${siteUrl}/blog/${slug}/`;
 
 const articleSchema = {
